@@ -6,7 +6,7 @@ HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SDK="${LMCODE_CPP:-$HERE/../lmcode-cpp}"
 LOCK="$HERE/sdk.lock"
 VENDOR=third_party/dslvm
-PINNED_COMMIT=7cf09164797324e07b0f2ebed8def995b007f095
+PINNED_COMMIT=62a3e5b1d9fb8b9c0acc426613574609809c972b
 hash() { if command -v sha256sum >/dev/null 2>&1; then sha256sum "$1"; else shasum -a 256 "$1"; fi | cut -c1-64; }
 if [ "${1:-}" = "--verify" ]; then
   [ -f "$LOCK" ] || { echo "sdk.lock missing" >&2; exit 1; }
